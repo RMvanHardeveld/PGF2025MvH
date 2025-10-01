@@ -1,0 +1,11 @@
+Toppings = ["kaas", "tomaat", "salami", "kappertjes", "olijven", "prosciutto"]
+print("De eerste topping is: ", Toppings[0])
+print("De derde topping is: ", Toppings[2])
+print("De laatste topping is: ", Toppings[-1])
+print("Alle toppings op mijn pizza zijn:", Toppings)
+Extra_topping = input("Welke topping zou je nog meer willen hebben:")
+Toppings.append(Extra_topping)
+print("Al mijn toppings zijn nu:",Toppings)
+Verwijder_topping = input("Welke topping wil je verwijderen:")
+Toppings.remove(Verwijder_topping)
+print("Mijn lievelings toppings zijn geworden:", Toppings)
